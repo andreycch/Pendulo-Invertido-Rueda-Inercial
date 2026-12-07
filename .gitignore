@@ -1,0 +1,24 @@
+# MATLAB y Simulink
+*.asv
+*.slxc
+*.autosave
+slprj/
+codegen/
+sccprj/
+
+# Arduino
+*.hex
+*.elf
+*.bin
+*.o
+build/
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Archivos temporales
+*.tmp
+*.bak
+*.log
